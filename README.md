@@ -24,9 +24,22 @@
 
 ## Установка
 
-1. Перейдите в раздел **[Releases](https://github.com/Kipoter-1/Ember/releases/latest)** и скачайте `Ember_Portable.zip` (или `Ember_With_YandexBridge.zip`, если нужно универсальное расширение для Яндекс Музыки, Spotify Web, YouTube Music, SoundCloud, VK и других сайтов).
+1. Перейдите в раздел **[Releases](https://github.com/Kipoter-1/Ember/releases/latest)** и скачайте `Ember_Portable.zip` — внутри уже находятся `Ember.exe` и папка браузерного расширения `yandex-music-bridge`.
 2. Распакуйте архив в любую папку с правами записи (например, `C:\Apps\Ember\`) и запустите `Ember.exe`.
-3. Дальнейшие обновления **Ember** будет скачивать и устанавливать сам.
+3. Дальнейшие обновления **Ember** (включая папку расширения `yandex-music-bridge`) будет скачивать и устанавливать сам.
+
+## Установка браузерного расширения (Музыкальный мост)
+
+Расширение [`yandex-music-bridge`](yandex-music-bridge/) нужно, чтобы Ember управлял музыкой и текстами прямо в браузере (Яндекс Музыка, Spotify Web, YouTube Music, SoundCloud, VK и любые свои сайты). Оно уже лежит в `Ember_Portable.zip`, в папке [yandex-music-bridge](yandex-music-bridge/) этого репозитория и отдельным архивом `Ember_MusicBridge_Extension.zip` в релизах.
+
+1. Откройте страницу расширений в браузере:
+   - Chrome: `chrome://extensions`
+   - Яндекс Браузер: `browser://extensions`
+   - Edge: `edge://extensions`
+   - Opera: `opera://extensions`
+2. Включите **Режим разработчика** (Developer mode).
+3. Нажмите **Загрузить распакованное расширение** (Load unpacked) и выберите папку `yandex-music-bridge` (рядом с `Ember.exe`).
+4. Откройте музыкальный сайт — значок моста в **Ember** подключится автоматически.
 
 ## Лицензия
 
